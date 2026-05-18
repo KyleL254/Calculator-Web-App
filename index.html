@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator App</title>
+
+    <!--Linking the required fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Decorative wording/text-->
+    <div class="floating-text text1">+</div>
+    <div class="floating-text text2">÷</div>
+    <div class="floating-text text3">x</div>
+    <div class="floating-text text4">=</div>
+    <div class="floating-text text5">25 + 6 x 2</div>
+    <div class="floating-text text6">BODMAS</div>
+    <div class="floating-text text7">0111</div>
+    <div class="floating-text text8">(8 x 4) ÷ 2</div>
+
+    <div class="calculator">
+        <div class="top-section">
+            <h1>calc</h1>
+
+            <div class="theme">
+                <span>THEME</span>
+
+                <div class="theme-box">
+                    <span>3</span>
+
+            </div>
+        </div>
+    </div>
+    <!--Calculator screen-->
+    <div class="screen" id="screen">
+        0
+    </div>
+
+    <!--Buttons-->
+    <div class="buttons">
+
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button class="delete">DEL</button>
+
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button>+</button>
+
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>-</button>
+
+        <button>.</button>
+        <button>0</button>
+        <button>/</button>
+        <button data-value="*">x</button> 
+        <!--Lets the multiplication button look like 'x' but code reads it as '*'-->
+
+        <button class="reset">RESET</button>
+        <button class="equal">=</button>
+    </div>
+
+    <!--Linking to javascript file-->
+    <script src="script.js"></script>
+</body>
+</html>
